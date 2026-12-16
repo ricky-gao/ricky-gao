@@ -1,0 +1,1 @@
+[![ricky-gao's AI token usage](https://whoburnedmore.com/api/embeds/ricky-gao?style=stats&theme=light&accent=mono&period=30d)](https://whoburnedmore.com/u/ricky-gao?utm_source=github&utm_medium=profile&utm_campaign=usage-card)
